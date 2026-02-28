@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عبد الخالق فروٹ سپلائر</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;600&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="am-logo">AM</span> عبد الخالق فروٹ سپلائر
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">ہوم</a></li>
+                <li><a href="#products">مصنوعات</a></li>
+                <li><a href="#trading">خرید و فروخت</a></li>
+                <li><a href="#markets">منڈیاں</a></li>
+                <li><a href="#blog">بلاگ</a></li>
+                <li><a href="#testimonials">آراء</a></li>
+                <li><a href="#contact">رابطہ کریں</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <!-- Video fallback to image if not loaded -->
+        <video autoplay muted loop playsinline class="hero-video">
+            <source
+                src="https://assets.mixkit.co/videos/preview/mixkit-farmer-walking-in-the-orange-orchard-4886-large.mp4"
+                type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">تازگی کی ضمانت، سیدھا باغات سے آپ تک</h1>
+            <p class="hero-subtitle">ہم اعلیٰ معیار کے مالٹے (کنو، مسمی) اور آڑو اگانے اور پورے ملک کی منڈیوں میں سپلائی
+                کرنے کے ماہر ہیں۔</p>
+            <a href="#products" class="btn btn-primary">ہماری مصنوعات دیکھیں <i class="fa-solid fa-arrow-left"></i></a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section products-section">
+        <div class="container">
+            <h2 class="section-title">ہماری خاص مصنوعات</h2>
+            <p class="section-desc">ہمارے پھل مٹھاس، ذائقے اور غذائیت سے بھرپور ہیں، جو سیدھے ہمارے سرسبز باغات سے لائے
+                جاتے ہیں۔ اپنی ضرورت کے مطابق مصنوعات کی کیٹگری (درجہ بندی) منتخب کریں۔</p>
+
+            <div class="category-header"
+                style="margin-bottom: 25px; border-bottom: 2px solid #e0e0e0; padding-bottom: 10px;">
+                <h3 style="font-size: 2rem; color: var(--primary-color);"><i class="fa-solid fa-lemon"
+                        style="color: var(--secondary-color); margin-left: 10px;"></i> ترشاوہ پھل (Citrus Fruits)</h3>
+            </div>
+            <div class="products-grid">
+                <!-- Orange Card -->
+                <div class="card product-card" style="background-image: url('assets/orange_orchard.png')">
+                    <div class="card-content">
+                        <h3>مالٹے (Oranges)</h3>
+                        <p><strong>اقسام:</strong> کنو، مسمی اور دیگر</p>
+                        <p>ہمارے باغ کے مالٹے اپنی بے مثال مٹھاس، رس اور بہترین رنگت کے لیے مشہور ہیں۔ ہم کوالٹی کے
+                            معاملے میں کوئی سمجھوتہ نہیں کرتے۔</p>
+                        <span class="season-badge"><i class="fa-regular fa-calendar"></i> سیزن: نومبر تا مارچ</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category-header"
+                style="margin-top: 50px; margin-bottom: 25px; border-bottom: 2px solid #e0e0e0; padding-bottom: 10px;">
+                <h3 style="font-size: 2rem; color: var(--primary-color);"><i class="fa-solid fa-apple-whole"
+                        style="color: var(--secondary-color); margin-left: 10px;"></i> گرمیوں کے خاص پھل (Summer Fruits)
+                </h3>
+            </div>
+            <div class="products-grid">
+                <!-- Peach Card -->
+                <div class="card product-card" style="background-image: url('assets/peach_harvest.png')">
+                    <div class="card-content">
+                        <h3>آڑو (Peaches)</h3>
+                        <p><strong>طرزِ ذائقہ:</strong> رسیلے، میٹھے اور تازہ</p>
+                        <p>اعلیٰ معیار اور دلکش رنگ والے آڑو جو خاص درجہ حرارت اور احتیاط کے ساتھ باغات سے چنے اور پیک
+                            کیے جاتے ہیں۔</p>
+                        <span class="season-badge"><i class="fa-regular fa-calendar"></i> سیزن: مئی تا جولائی</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trading Section -->
+    <section id="trading" class="section trading-section">
+        <div class="container">
+            <div class="trading-content">
+                <div class="trading-text">
+                    <h2 class="section-title">باغات میں خرید و فروخت</h2>
+                    <p>ہماری خریدو فروخت منڈیوں تک محدود نہیں، بلکہ ہم باغات کے اندر جا کر براہ راست کسانوں اور مالکان
+                        سے شفاف اور بہترین سودے کرتے ہیں۔</p>
+                    <ul class="trading-features">
+                        <li><i class="fa-solid fa-handshake-angle"></i> <strong>براہ راست سودے:</strong> باغ کے اندر
+                            تازہ پھلوں کی جانچ پڑتال اور شفاف خرید و فروخت، جس سے معیار کی ۱۰۰ فیصد ضمانت ملتی ہے۔</li>
+                        <li><i class="fa-solid fa-truck-fast"></i> <strong>فوری ترسیل:</strong> باغ سے سیدھا منڈی اور
+                            خریداروں تک مال کی بروقت اور محفوظ سپلائی، تاکہ تازگی برقرار رہے۔</li>
+                        <li><i class="fa-solid fa-scale-balanced"></i> <strong>بہترین ریٹ اور اعتماد:</strong> فروٹ کے
+                            معیار کے مطابق مناسب ترین قیمتیں، دونوں اطراف کے مکمل اعتماد کے ساتھ۔</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary" style="margin-top:20px;">ہم سے رابطہ کریں <i
+                            class="fa-solid fa-arrow-left"></i></a>
+                </div>
+                <div class="trading-image">
+                    <img src="assets/orchard_trading.png" alt="Orchard Trading">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quality Section -->
+    <section id="quality" class="section quality-section">
+        <div class="container">
+            <div class="quality-content">
+                <div class="quality-text">
+                    <h2 class="section-title">معیار اور پیکنگ (Quality Control)</h2>
+                    <p>ہم پھلوں کے ٹوٹنے سے لے کر آپ تک پہنچنے تک ہر مرحلے پر انتہائی احتیاط برتتے ہیں۔ ہماری پیکنگ اس
+                        بات کو یقینی بناتی ہے کہ پھل کی تازگی اور شکل برقرار رہے۔</p>
+                    <ul class="quality-features">
+                        <li><i class="fa-solid fa-check-circle"></i> <strong>دستی چناؤ (Hand-Picking):</strong> پھلوں کو
+                            نہایت نرمی سے توڑا جاتا ہے تاکہ ان پر کوئی داغ نہ آئے۔</li>
+                        <li><i class="fa-solid fa-boxes-packing"></i> <strong>محفوظ پیکنگ:</strong> مضبوط اور ہوادار
+                            لکڑی کی کریٹس اور گتے کے باکس استعمال کیے جاتے ہیں جو سفر میں پھل کو خراب نہیں ہونے دیتے۔
+                        </li>
+                        <li><i class="fa-solid fa-temperature-arrow-down"></i> <strong>درجہ حرارت کا کنٹرول:</strong>
+                            پیکنگ کے دوران پھلوں کو ٹھنڈا رکھا جاتا ہے تاکہ تازگی لوٹ نہ جائے۔</li>
+                    </ul>
+                </div>
+                <div class="quality-image">
+                    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=1000"
+                        alt="Fruit Packing">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Markets Section -->
+    <section id="markets" class="section markets-section" style="background-color: var(--white);">
+        <div class="container">
+            <h2 class="section-title">ہماری فراہمی کی بڑی منڈیاں</h2>
+            <p class="section-desc">ہم پورے پاکستان، خاص طور پر کراچی، لاہور اور پشاور کی بڑی منڈیوں تک تازہ اور اعلیٰ
+                معیار کے پھل پہنچاتے ہیں۔</p>
+
+            <div class="markets-grid"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px;">
+                <!-- Karachi -->
+                <div class="market-card"
+                    style="border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-soft); text-align: center; background: #fff; transition: var(--transition);">
+                    <img src="https://images.unsplash.com/photo-1574057863152-32b509ef835b?auto=format&fit=crop&q=80&w=600"
+                        alt="Karachi Mandi" style="width: 100%; height: 250px; object-fit: cover;">
+                    <div style="padding: 20px;">
+                        <h3 style="color: var(--primary-color); font-size: 1.8rem; margin-bottom: 5px;">کراچی منڈی</h3>
+                        <p style="color: var(--text-muted); font-size: 1.1rem;">پاکستان کی سب سے بڑی فروٹ مارکیٹ</p>
+                    </div>
+                </div>
+                <!-- Lahore -->
+                <div class="market-card"
+                    style="border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-soft); text-align: center; background: #fff; transition: var(--transition);">
+                    <img src="https://images.unsplash.com/photo-1601614408119-9524fcace867?auto=format&fit=crop&q=80&w=600"
+                        alt="Lahore Mandi" style="width: 100%; height: 250px; object-fit: cover;">
+                    <div style="padding: 20px;">
+                        <h3 style="color: var(--primary-color); font-size: 1.8rem; margin-bottom: 5px;">لاہور منڈی</h3>
+                        <p style="color: var(--text-muted); font-size: 1.1rem;">پنجاب کی مرکزی پھل منڈی جہاں ہر روز تازہ
+                            مال پہنچتا ہے</p>
+                    </div>
+                </div>
+                <!-- Peshawar -->
+                <div class="market-card"
+                    style="border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-soft); text-align: center; background: #fff; transition: var(--transition);">
+                    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=600"
+                        alt="Peshawar Mandi" style="width: 100%; height: 250px; object-fit: cover;">
+                    <div style="padding: 20px;">
+                        <h3 style="color: var(--primary-color); font-size: 1.8rem; margin-bottom: 5px;">پشاور منڈی</h3>
+                        <p style="color: var(--text-muted); font-size: 1.1rem;">خیبر پختونخوا کا سب سے بڑا تجارتی مرکز
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="section blog-section" style="background-color: var(--white);">
+        <div class="container">
+            <h2 class="section-title">فروٹ بلاگ: فائدے اور ترکیبیں</h2>
+            <p class="section-desc">تازہ پھلوں کے حیرت انگیز صحت بخش فوائد اور ان سے بننے والے مزیدار پکوانوں اور
+                مشروبات کی تراکیب۔</p>
+
+            <div class="blog-grid"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; margin-top: 40px;">
+                <!-- Blog 1 -->
+                <div class="blog-card"
+                    style="border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-soft); background: #fdfdfd; transition: var(--transition);">
+                    <img src="https://images.unsplash.com/photo-1549888834-3ec93abae044?auto=format&fit=crop&q=80&w=600"
+                        alt="Orange Juice" style="width: 100%; height: 230px; object-fit: cover;">
+                    <div style="padding: 25px;">
+                        <span
+                            style="background: var(--peach-color); color: var(--secondary-color); padding: 5px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: bold; margin-bottom: 15px; display: inline-block;">صحت
+                            کے فوائد</span>
+                        <h3 style="color: var(--primary-color); font-size: 1.5rem; margin-bottom: 10px;">روزانہ مالٹے کا
+                            جوس پینے کے 5 بڑے فائدے</h3>
+                        <p style="color: var(--text-muted); font-size: 1rem; margin-bottom: 15px;">وٹامن سی سے بھرپور
+                            مالٹے کا جوس آپ کے مدافعتی نظام کو کس طرح مضبوط بناتا ہے اور جلد کو نکھارتا ہے۔</p>
+                        <a href="#"
+                            style="color: var(--secondary-color); font-weight: bold; display: inline-flex; align-items: center; gap: 8px; transition: 0.3s;">مزید
+                            پڑھیں <i class="fa-solid fa-arrow-left"></i></a>
+                    </div>
+                </div>
+                <!-- Blog 2 -->
+                <div class="blog-card"
+                    style="border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-soft); background: #fdfdfd; transition: var(--transition);">
+                    <img src="https://images.unsplash.com/photo-1590005354167-6da97ce2311f?auto=format&fit=crop&q=80&w=600"
+                        alt="Peach Smoothie" style="width: 100%; height: 230px; object-fit: cover;">
+                    <div style="padding: 25px;">
+                        <span
+                            style="background: #e8f5e9; color: var(--primary-color); padding: 5px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: bold; margin-bottom: 15px; display: inline-block;">مزیدار
+                            ترکیب</span>
+                        <h3 style="color: var(--primary-color); font-size: 1.5rem; margin-bottom: 10px;">آڑو کا مزیدار
+                            اور ٹھنڈا شیک بنانے کا طریقہ</h3>
+                        <p style="color: var(--text-muted); font-size: 1rem; margin-bottom: 15px;">گرمیوں کے موسم میں
+                            تازہ آڑو سے ایک بہترین، صحت بخش اور ٹھنڈا شربت گھر پر باآسانی تیار کریں۔</p>
+                        <a href="#"
+                            style="color: var(--secondary-color); font-weight: bold; display: inline-flex; align-items: center; gap: 8px; transition: 0.3s;">مزید
+                            پڑھیں <i class="fa-solid fa-arrow-left"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section testimonials-section" style="background-color: var(--bg-color);">
+        <div class="container">
+            <h2 class="section-title">صارفین کی آراء</h2>
+            <p class="section-desc">ہمارے معزز خریداروں اور ڈیلرز کے تاثرات جانیں جنہوں نے ہمارے پھلوں کی تازگی اور
+                معیار پر اعتماد کیا۔</p>
+
+            <div class="testimonials-grid"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px;">
+                <div class="testimonial-card"
+                    style="background: #fff; padding: 35px; border-radius: 20px; box-shadow: var(--shadow-soft); text-align: center; position: relative; transition: var(--transition);">
+                    <i class="fa-solid fa-quote-left"
+                        style="font-size: 2.5rem; color: rgba(245, 127, 23, 0.2); position: absolute; top: 20px; right: 30px;"></i>
+                    <p
+                        style="font-size: 1.15rem; color: var(--text-muted); margin-bottom: 25px; font-style: italic; position: relative; z-index: 1;">
+                        "عبد الخالق فروٹ سپلائر کے مالٹے بہت رسیلے اور میٹھے ہوتے ہیں۔ ہماری پوری مارکیٹ میں ان کی مانگ
+                        سب سے زیادہ ہے۔"</p>
+                    <div style="border-top: 1px solid #eee; padding-top: 15px; margin-top: 15px;">
+                        <h4 style="color: var(--primary-color); font-size: 1.3rem;">حاجی رضوان</h4>
+                        <p style="color: var(--secondary-color); font-size: 0.95rem; font-weight: bold;">تھوک فروش،
+                            لاہور منڈی</p>
+                    </div>
+                </div>
+                <div class="testimonial-card"
+                    style="background: #fff; padding: 35px; border-radius: 20px; box-shadow: var(--shadow-soft); text-align: center; position: relative; transition: var(--transition);">
+                    <i class="fa-solid fa-quote-left"
+                        style="font-size: 2.5rem; color: rgba(245, 127, 23, 0.2); position: absolute; top: 20px; right: 30px;"></i>
+                    <p
+                        style="font-size: 1.15rem; color: var(--text-muted); margin-bottom: 25px; font-style: italic; position: relative; z-index: 1;">
+                        "ان کی پیکنگ کا معیار بہت اعلیٰ ہے۔ آڑو جب ہمارے پاس کراچی پہنچتے ہیں تو ایسے لگتے ہیں جیسے ابھی
+                        باغ سے توڑے ہوں۔"</p>
+                    <div style="border-top: 1px solid #eee; padding-top: 15px; margin-top: 15px;">
+                        <h4 style="color: var(--primary-color); font-size: 1.3rem;">شاہد علی</h4>
+                        <p style="color: var(--secondary-color); font-size: 0.95rem; font-weight: bold;">فروٹ ڈیلر،
+                            کراچی منڈی</p>
+                    </div>
+                </div>
+                <div class="testimonial-card"
+                    style="background: #fff; padding: 35px; border-radius: 20px; box-shadow: var(--shadow-soft); text-align: center; position: relative; transition: var(--transition);">
+                    <i class="fa-solid fa-quote-left"
+                        style="font-size: 2.5rem; color: rgba(245, 127, 23, 0.2); position: absolute; top: 20px; right: 30px;"></i>
+                    <p
+                        style="font-size: 1.15rem; color: var(--text-muted); margin-bottom: 25px; font-style: italic; position: relative; z-index: 1;">
+                        "میں پچھلے 5 سالوں سے ان سے سودا کر رہا ہوں۔ بروقت ترسیل اور بہترین ریٹ ان کی پہچان ہے۔ ہمیشہ
+                        صاف ستھرا مال ملتا ہے۔"</p>
+                    <div style="border-top: 1px solid #eee; padding-top: 15px; margin-top: 15px;">
+                        <h4 style="color: var(--primary-color); font-size: 1.3rem;">خان محمد</h4>
+                        <p style="color: var(--secondary-color); font-size: 0.95rem; font-weight: bold;">آڑہتی، پشاور
+                            منڈی</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">ہم سے رابطہ کریں</h2>
+            <p class="section-desc">تھوک آرڈر اور ریٹ جاننے کے لیے آج ہی رابطہ کریں۔ واٹس ایپ کے ذریعے فوری جواب حاصل
+                کریں!</p>
+
+            <div class="contact-grid">
+                <!-- Info -->
+                <div class="contact-info">
+                    <div class="info-card">
+                        <i class="fa-solid fa-phone"></i>
+                        <h4>فون نمبر</h4>
+                        <p dir="ltr">0341 6249468</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <h4>مین پتہ</h4>
+                        <p>پلئی ملاکنڈ ایجنسی، خیبر پختونخوا، پاکستان</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <h4>واٹس ایپ</h4>
+                        <a href="https://wa.me/923416249468?text=السلام علیکم، مجھے پھلوں کی سپلائی کے حوالے سے معلومات درکار ہیں۔"
+                            target="_blank" class="btn btn-whatsapp-small">
+                            میسج کریں
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="contact-form">
+                    <form id="orderForm">
+                        <div class="form-group">
+                            <label>آپ کا نام</label>
+                            <input type="text" placeholder="مثلاً: علی احمد" required>
+                        </div>
+                        <div class="form-group">
+                            <label>فون نمبر</label>
+                            <input type="tel" dir="ltr" placeholder="0341 6249468" required>
+                        </div>
+                        <div class="form-group">
+                            <label>شہر کا نام</label>
+                            <input type="text" placeholder="مثلاً: کراچی" required>
+                        </div>
+                        <div class="form-group">
+                            <label>پھل کا انتخاب کریں</label>
+                            <select required>
+                                <option value="">--- منتخب کریں ---</option>
+                                <option value="oranges">مالٹے (کنو/مسمی)</option>
+                                <option value="peaches">آڑو</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>میسج (آرڈر کی تفصیلات)</label>
+                            <textarea rows="4" placeholder="مقدار اور دیگر تفصیلات درج کریں..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">پیغام بھیجیں <i
+                                class="fa-regular fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 عبد الخالق فروٹ سپلائر۔ جملہ حقوق محفوظ ہیں۔</p>
+        </div>
+    </footer>
+
+    <!-- Fixed WhatsApp Button -->
+    <a href="https://wa.me/923416249468?text=السلام علیکم، مجھے ریٹ اور مزید معلومات درکار ہیں۔" target="_blank"
+        class="whatsapp-float">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
